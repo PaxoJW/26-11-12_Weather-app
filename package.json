@@ -1,18 +1,26 @@
 {
-  "name": "todo_26-12-10",
+  "name": "weather-app_26-12-12",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PaxoJW/26-11-12_Weather-app.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/PaxoJW/26-11-12_Weather-app/issues"
+  },
+  "homepage": "https://github.com/PaxoJW/26-11-12_Weather-app#readme",
   "devDependencies": {
-    "dev-server": "^0.2.0",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
   }
 }
